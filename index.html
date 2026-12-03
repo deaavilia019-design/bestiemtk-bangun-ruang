@@ -100,3 +100,970 @@
         </button>
         <button data-section="materi" class="nav-pill shrink-0 rounded-xl bg-teal-50 px-3.5 py-2 text-xs sm:text-sm font-semibold text-slate-700 transition hover:bg-teal-100">
           2. Materi Interaktif
+        </button>
+        <button data-section="simulasi3d" class="nav-pill shrink-0 rounded-xl bg-teal-50 px-3.5 py-2 text-xs sm:text-sm font-semibold text-slate-700 transition hover:bg-teal-100">
+          3. Simulasi 3D &amp; GeoGebra
+        </button>
+        <button data-section="kuis" class="nav-pill shrink-0 rounded-xl bg-teal-50 px-3.5 py-2 text-xs sm:text-sm font-semibold text-slate-700 transition hover:bg-teal-100">
+          4. Kuis Berbabak &amp; Papan Hitung
+        </button>
+        <button data-section="arcade" class="nav-pill shrink-0 rounded-xl bg-teal-50 px-3.5 py-2 text-xs sm:text-sm font-semibold text-slate-700 transition hover:bg-teal-100">
+          5. 4 Mode Game Arcade
+        </button>
+        <button data-section="bestieai" class="nav-pill shrink-0 rounded-xl bg-teal-50 px-3.5 py-2 text-xs sm:text-sm font-semibold text-slate-700 transition hover:bg-teal-100">
+          6. Bestie AI
+        </button>
+        <button data-section="rekor" class="nav-pill shrink-0 rounded-xl bg-teal-50 px-3.5 py-2 text-xs sm:text-sm font-semibold text-slate-700 transition hover:bg-teal-100">
+          7. Rekor &amp; Les Privat
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-4 py-6">
+
+    <!-- 1. BERANDA -->
+    <section id="section-beranda" class="page-section space-y-6">
+      <div class="glass-card rounded-3xl p-6 sm:p-8">
+        <div class="grid items-center gap-6 lg:grid-cols-12">
+          <div class="space-y-4 lg:col-span-7">
+            <span class="inline-block rounded-full bg-sky-100 px-3.5 py-1 text-xs font-semibold text-sky-800">
+              Portal Belajar Mandiri &amp; Les Privat Bestiemtk
+            </span>
+            <h1 class="font-display text-2xl sm:text-4xl font-extrabold leading-tight text-slate-900">
+              Pahami Bangun Ruang Sisi Datar Lebih Jelas &amp; Menyenangkan
+            </h1>
+            <p class="text-sm sm:text-base leading-relaxed text-slate-700">
+              Mulai dari kubus, balok, prisma, hingga limas—pelajari konsep luas permukaan dan volume lewat visual 3D, kalkulator interaktif, kuis berbabak dengan <strong>Papan Hitung</strong>, 4 mode game arcade, dan pendamping <strong>Bestie AI</strong>.
+            </p>
+            <div class="flex flex-wrap gap-3 pt-1">
+              <button onclick="switchSection('materi')" class="rounded-xl bg-teal-600 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-teal-700">
+                Mulai Belajar Materi
+              </button>
+              <button onclick="switchSection('kuis')" class="rounded-xl bg-sky-600 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-sky-700">
+                Latihan Kuis &amp; Papan Hitung
+              </button>
+              <button onclick="switchSection('arcade')" class="rounded-xl border border-teal-300 bg-emerald-50 px-4 py-2.5 text-sm font-semibold text-teal-900 transition hover:bg-emerald-100">
+                Main Game Arcade
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3 sm:gap-4 lg:col-span-5">
+            <div class="rounded-2xl border border-sky-200 bg-sky-50/80 p-4">
+              <p class="text-xs font-semibold text-sky-800">Visualisasi</p>
+              <p class="mt-1 font-display text-lg font-bold text-slate-900">Simulasi 3D</p>
+              <p class="mt-1 text-xs text-slate-600">Putar bangun ruang &amp; cek jaring-jaring konsepnya.</p>
+            </div>
+            <div class="rounded-2xl border border-teal-200 bg-teal-50/80 p-4">
+              <p class="text-xs font-semibold text-teal-800">Coretan Digital</p>
+              <p class="mt-1 font-display text-lg font-bold text-slate-900">Papan Hitung</p>
+              <p class="mt-1 text-xs text-slate-600">Hitung luas &amp; volume langsung di layar sebelum menjawab.</p>
+            </div>
+            <div class="rounded-2xl border border-emerald-200 bg-emerald-50/80 p-4">
+              <p class="text-xs font-semibold text-emerald-800">Tantangan Seru</p>
+              <p class="mt-1 font-display text-lg font-bold text-slate-900">4 Mode Arcade</p>
+              <p class="mt-1 text-xs text-slate-600">Uji kecepatan, ketelitian, dan logika ruang.</p>
+            </div>
+            <div class="rounded-2xl border border-cyan-200 bg-cyan-50/80 p-4">
+              <p class="text-xs font-semibold text-cyan-800">Asisten Belajar</p>
+              <p class="mt-1 font-display text-lg font-bold text-slate-900">Bestie AI</p>
+              <p class="mt-1 text-xs text-slate-600">Bantu langkah penyelesaian dan pilih rumus yang tepat.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid gap-4 sm:grid-cols-4">
+        <div class="glass-card rounded-2xl p-4">
+          <p class="text-xs font-semibold text-teal-700">1. Kubus</p>
+          <p class="mt-1 text-sm font-semibold text-slate-900">Lp = 6s² | V = s³</p>
+          <p class="mt-1 text-xs text-slate-600">6 sisi persegi kongruen dan 12 rusuk sama panjang.</p>
+        </div>
+        <div class="glass-card rounded-2xl p-4">
+          <p class="text-xs font-semibold text-sky-700">2. Balok</p>
+          <p class="mt-1 text-sm font-semibold text-slate-900">Lp = 2(pl + pt + lt) | V = p × l × t</p>
+          <p class="mt-1 text-xs text-slate-600">3 pasang sisi berhadapan yang berukuran sama.</p>
+        </div>
+        <div class="glass-card rounded-2xl p-4">
+          <p class="text-xs font-semibold text-emerald-700">3. Prisma</p>
+          <p class="mt-1 text-sm font-semibold text-slate-900">Lp = 2·La + Ka·t | V = La × t</p>
+          <p class="mt-1 text-xs text-slate-600">Alas dan tutup sejajar serta kongruen sesuai bentuk alas.</p>
+        </div>
+        <div class="glass-card rounded-2xl p-4">
+          <p class="text-xs font-semibold text-cyan-700">4. Limas</p>
+          <p class="mt-1 text-sm font-semibold text-slate-900">Lp = La + ΣL_sisi tegak | V = ⅓ × La × t</p>
+          <p class="mt-1 text-xs text-slate-600">Memiliki satu titik puncak dan sisi tegak berbentuk segitiga.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. MATERI INTERAKTIF -->
+    <section id="section-materi" class="page-section hidden space-y-6">
+      <div class="glass-card rounded-3xl p-6">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900">Materi Interaktif &amp; Kalkulator Rumus</h2>
+            <p class="text-sm text-slate-600">Pilih bangun ruang untuk melihat rumus, unsur utama, dan simulasi hitung otomatis.</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button onclick="selectBangun('kubus')" id="btn-m-kubus" class="bangun-tab rounded-xl bg-teal-600 px-3.5 py-2 text-xs sm:text-sm font-semibold text-white">Kubus</button>
+            <button onclick="selectBangun('balok')" id="btn-m-balok" class="bangun-tab rounded-xl bg-teal-50 px-3.5 py-2 text-xs sm:text-sm font-semibold text-slate-700 hover:bg-teal-100">Balok</button>
+            <button onclick="selectBangun('prisma')" id="btn-m-prisma" class="bangun-tab rounded-xl bg-teal-50 px-3.5 py-2 text-xs sm:text-sm font-semibold text-slate-700 hover:bg-teal-100">Prisma Segitiga</button>
+            <button onclick="selectBangun('limas')" id="btn-m-limas" class="bangun-tab rounded-xl bg-teal-50 px-3.5 py-2 text-xs sm:text-sm font-semibold text-slate-700 hover:bg-teal-100">Limas Segiempat</button>
+          </div>
+        </div>
+
+        <div class="mt-6 grid gap-6 lg:grid-cols-12">
+          <div id="materi-penjelasan" class="space-y-4 rounded-2xl border border-teal-200/80 bg-teal-50/50 p-5 lg:col-span-6"></div>
+
+          <div class="space-y-4 rounded-2xl border border-sky-200/80 bg-sky-50/50 p-5 lg:col-span-6">
+            <h3 class="font-display text-lg font-bold text-slate-900">Kalkulator Interaktif</h3>
+            <div id="kalkulator-inputs" class="grid gap-3 sm:grid-cols-2"></div>
+            <div id="kalkulator-hasil" class="rounded-2xl bg-white p-4 border border-sky-200 space-y-2"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SIMULASI 3D & GEOGEBRA -->
+    <section id="section-simulasi3d" class="page-section hidden space-y-6">
+      <div class="glass-card rounded-3xl p-6 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900">Simulasi 3D Interaktif</h2>
+            <p class="text-sm text-slate-600">Seret untuk memutar bangun ruang, gunakan tombol bentuk, dan buka GeoGebra 3D di tab baru.</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button onclick="setThreeShape('cube')" class="rounded-xl bg-teal-600 px-3.5 py-2 text-xs sm:text-sm font-semibold text-white hover:bg-teal-700">Kubus</button>
+            <button onclick="setThreeShape('box')" class="rounded-xl bg-sky-600 px-3.5 py-2 text-xs sm:text-sm font-semibold text-white hover:bg-sky-700">Balok</button>
+            <button onclick="setThreeShape('prism')" class="rounded-xl bg-emerald-600 px-3.5 py-2 text-xs sm:text-sm font-semibold text-white hover:bg-emerald-700">Prisma Segitiga</button>
+            <button onclick="setThreeShape('pyramid')" class="rounded-xl bg-cyan-600 px-3.5 py-2 text-xs sm:text-sm font-semibold text-white hover:bg-cyan-700">Limas Segiempat</button>
+          </div>
+        </div>
+
+        <div class="grid gap-6 lg:grid-cols-12">
+          <div class="lg:col-span-7 space-y-2">
+            <div id="three-container" class="h-[360px] w-full overflow-hidden rounded-2xl border border-teal-200 bg-gradient-to-b from-sky-100 to-teal-50"></div>
+            <p class="text-xs text-slate-600">
+              Bentuk aktif: <strong id="three-shape-label" class="text-slate-900">Kubus</strong> — Rotasi otomatis berjalan lembut; seret mouse/jari untuk memutar arah pandang.
+            </p>
+          </div>
+
+          <!-- Panel GeoGebra Aman Tanpa Kotak Putih Kosong -->
+          <div class="lg:col-span-5 flex flex-col justify-between rounded-2xl border border-sky-200 bg-gradient-to-br from-sky-50 to-emerald-50 p-5">
+            <div class="space-y-3">
+              <span class="inline-block rounded-full bg-teal-100 px-3 py-1 text-xs font-semibold text-teal-800">
+                GeoGebra 3D Terintegrasi
+              </span>
+              <h3 class="font-display text-lg font-bold text-slate-900">Eksplorasi Ruang di GeoGebra 3D</h3>
+              <p class="text-sm leading-relaxed text-slate-700">
+                Agar ruang kerja GeoGebra 3D tampil penuh tanpa terhalang kotak sempit atau layar putih di browser tertentu, buka langsung melalui tombol di bawah ini:
+              </p>
+              <ul class="space-y-1.5 text-xs sm:text-sm text-slate-700 list-disc pl-5">
+                <li>Amati potongan bidang, tinggi limas/prisma, dan ukuran rusuk secara leluasa.</li>
+                <li>Cocok dipakai berdampingan dengan <strong>Papan Hitung</strong> saat mengerjakan latihan.</li>
+              </ul>
+            </div>
+
+            <div class="mt-5 space-y-2.5">
+              <a
+                id="ggb-external-btn"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex w-full items-center justify-center gap-2 rounded-xl bg-teal-600 px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-teal-700"
+              >
+                <span>Buka GeoGebra 3D di Tab Baru</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <button
+                onclick="switchSection('kuis')"
+                class="w-full rounded-xl border border-teal-300 bg-white px-4 py-2.5 text-xs sm:text-sm font-semibold text-teal-900 transition hover:bg-teal-50"
+              >
+                Lanjut ke Kuis &amp; Papan Hitung
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. KUIS BERBABAK TANPA BATAS & PAPAN HITUNG -->
+    <section id="section-kuis" class="page-section hidden space-y-6">
+      <div class="glass-card rounded-3xl p-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 pb-4">
+          <div>
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900">Kuis Berbabak Tanpa Batas</h2>
+            <p class="text-sm text-slate-600">Kerjakan soal bertahap tanpa batas ronde, gunakan <strong>Papan Hitung</strong> untuk mencoret-coret hitungan.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 text-xs sm:text-sm font-semibold">
+            <span class="rounded-xl bg-teal-100 px-3 py-1.5 text-teal-900">Babak: <span id="quiz-round">1</span></span>
+            <span class="rounded-xl bg-sky-100 px-3 py-1.5 text-sky-900">Skor: <span id="quiz-score">0</span></span>
+            <span class="rounded-xl bg-emerald-100 px-3 py-1.5 text-emerald-900">Runtun Benar: <span id="quiz-streak">0</span></span>
+          </div>
+        </div>
+
+        <div class="mt-6 grid gap-6 lg:grid-cols-12">
+          <!-- Area Soal -->
+          <div class="lg:col-span-6 space-y-4 rounded-2xl border border-teal-200 bg-white p-5">
+            <div class="flex items-center justify-between">
+              <span id="quiz-topic-badge" class="rounded-full bg-sky-100 px-3 py-1 text-xs font-semibold text-sky-800">Kubus</span>
+              <button onclick="generateQuizQuestion()" class="text-xs font-semibold text-teal-700 hover:underline">
+                Ganti Soal Baru
+              </button>
+            </div>
+            <p id="quiz-question" class="text-base font-semibold leading-relaxed text-slate-900"></p>
+
+            <div class="flex flex-col sm:flex-row gap-2.5">
+              <input
+                id="quiz-answer-input"
+                type="number"
+                step="any"
+                placeholder="Masukkan jawaban angka..."
+                class="flex-1 rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm font-medium text-slate-900 focus:border-teal-500 focus:outline-none"
+              />
+              <button onclick="checkQuizAnswer()" class="rounded-xl bg-teal-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-teal-700">
+                Periksa Jawaban
+              </button>
+            </div>
+
+            <div id="quiz-feedback" class="hidden rounded-xl p-3.5 text-sm font-medium"></div>
+
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-2">
+              <button onclick="toggleQuizHint()" class="text-xs font-semibold text-sky-700 hover:underline">
+                Lihat Bantuan Rumus
+              </button>
+              <button id="next-quiz-btn" onclick="nextQuizRound()" class="hidden rounded-xl bg-sky-600 px-4 py-2 text-xs sm:text-sm font-semibold text-white hover:bg-sky-700">
+                Babak Berikutnya →
+              </button>
+            </div>
+            <p id="quiz-hint" class="hidden rounded-xl bg-sky-50 p-3 text-xs text-slate-700"></p>
+          </div>
+
+          <!-- Papan Hitung -->
+          <div class="lg:col-span-6 space-y-3 rounded-2xl border border-sky-200 bg-sky-50/50 p-5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 class="font-display text-base font-bold text-slate-900">Papan Hitung</h3>
+                <p class="text-xs text-slate-600">Tulis langkah perkalian, luas alas, atau tinggi bangun ruang di sini.</p>
+              </div>
+              <div class="flex items-center gap-2">
+                <button onclick="setPenColor('#0284c7')" class="h-6 w-6 rounded-full bg-sky-600 ring-2 ring-white" title="Tinta Biru"></button>
+                <button onclick="setPenColor('#0d9488')" class="h-6 w-6 rounded-full bg-teal-600 ring-2 ring-white" title="Tinta Teal"></button>
+                <button onclick="setPenColor('#0f172a')" class="h-6 w-6 rounded-full bg-slate-900 ring-2 ring-white" title="Tinta Hitam"></button>
+                <button onclick="clearPapanHitung()" class="rounded-lg border border-slate-300 bg-white px-2.5 py-1 text-xs font-semibold text-slate-700 hover:bg-slate-100">
+                  Bersihkan
+                </button>
+              </div>
+            </div>
+            <canvas id="papan-hitung-canvas" width="520" height="270" class="papan-hitung w-full rounded-xl border border-slate-300 bg-white"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 4 MODE GAME ARCADE -->
+    <section id="section-arcade" class="page-section hidden space-y-6">
+      <div class="glass-card rounded-3xl p-6 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900">4 Mode Game Arcade</h2>
+            <p class="text-sm text-slate-600">Pilih mode permainan yang paling seru untuk melatih kecepatan dan ketepatan bangun ruang.</p>
+          </div>
+          <span class="rounded-xl bg-emerald-100 px-3.5 py-1.5 text-xs sm:text-sm font-semibold text-emerald-900">
+            Skor Arcade: <span id="arcade-score">0</span>
+          </span>
+        </div>
+
+        <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <button onclick="startArcadeMode(1)" class="rounded-2xl border border-teal-200 bg-teal-50 p-4 text-left transition hover:bg-teal-100">
+            <p class="text-xs font-semibold text-teal-700">Mode 1</p>
+            <p class="mt-1 font-display text-base font-bold text-slate-900">Kilat Volume</p>
+            <p class="mt-1 text-xs text-slate-600">Hitung cepat volume kubus, balok, prisma, dan limas.</p>
+          </button>
+          <button onclick="startArcadeMode(2)" class="rounded-2xl border border-sky-200 bg-sky-50 p-4 text-left transition hover:bg-sky-100">
+            <p class="text-xs font-semibold text-sky-700">Mode 2</p>
+            <p class="mt-1 font-display text-base font-bold text-slate-900">Tebak Bangun</p>
+            <p class="mt-1 text-xs text-slate-600">Kenali bangun ruang dari ciri rusuk, sisi, dan titik sudut.</p>
+          </button>
+          <button onclick="startArcadeMode(3)" class="rounded-2xl border border-emerald-200 bg-emerald-50 p-4 text-left transition hover:bg-emerald-100">
+            <p class="text-xs font-semibold text-emerald-700">Mode 3</p>
+            <p class="mt-1 font-display text-base font-bold text-slate-900">Master Luas Permukaan</p>
+            <p class="mt-1 text-xs text-slate-600">Tentukan luas seluruh sisi bangun ruang dengan cermat.</p>
+          </button>
+          <button onclick="startArcadeMode(4)" class="rounded-2xl border border-cyan-200 bg-cyan-50 p-4 text-left transition hover:bg-cyan-100">
+            <p class="text-xs font-semibold text-cyan-700">Mode 4</p>
+            <p class="mt-1 font-display text-base font-bold text-slate-900">Tantangan Campuran</p>
+            <p class="mt-1 text-xs text-slate-600">Gabungan soal logika ruang, luas, dan volume acak.</p>
+          </button>
+        </div>
+
+        <div id="arcade-arena" class="rounded-2xl border border-slate-200 bg-white p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 id="arcade-mode-title" class="font-display text-lg font-bold text-slate-900">Mode 1: Kilat Volume</h3>
+            <button onclick="nextArcadeChallenge()" class="rounded-xl bg-sky-50 px-3 py-1.5 text-xs font-semibold text-sky-800 hover:bg-sky-100">
+              Soal Baru
+            </button>
+          </div>
+          <p id="arcade-prompt" class="text-sm sm:text-base font-semibold text-slate-800"></p>
+          <div id="arcade-options" class="grid gap-2.5 sm:grid-cols-2"></div>
+          <p id="arcade-result" class="text-sm font-semibold"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. BESTIE AI -->
+    <section id="section-bestieai" class="page-section hidden space-y-6">
+      <div class="glass-card rounded-3xl p-6 space-y-4">
+        <div>
+          <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900">Bestie AI — Asisten Belajar Bangun Ruang</h2>
+          <p class="text-sm text-slate-600">Ketik pertanyaan rumus, langkah pengerjaan, atau pilih topik cepat di bawah ini.</p>
+        </div>
+
+        <div class="flex flex-wrap gap-2">
+          <button onclick="askBestiePreset('Bagaimana cara menghitung volume limas segiempat?')" class="rounded-xl bg-teal-50 px-3 py-1.5 text-xs font-semibold text-teal-800 hover:bg-teal-100">
+            Rumus Volume Limas
+          </button>
+          <button onclick="askBestiePreset('Apa beda luas permukaan kubus dan balok?')" class="rounded-xl bg-sky-50 px-3 py-1.5 text-xs font-semibold text-sky-800 hover:bg-sky-100">
+            Beda Kubus &amp; Balok
+          </button>
+          <button onclick="askBestiePreset('Bagaimana cara mencari luas permukaan prisma segitiga?')" class="rounded-xl bg-emerald-50 px-3 py-1.5 text-xs font-semibold text-emerald-800 hover:bg-emerald-100">
+            Luas Prisma Segitiga
+          </button>
+        </div>
+
+        <div id="bestie-chat-log" class="max-h-80 space-y-3 overflow-y-auto rounded-2xl border border-slate-200 bg-slate-50/80 p-4">
+          <div class="rounded-2xl bg-white p-3.5 text-sm text-slate-800 shadow-xs border border-teal-100">
+            <p class="font-semibold text-teal-700">Bestie AI</p>
+            <p class="mt-1">Halo! Mau dibantu pahami rumus, langkah penyelesaian soal, atau perbedaan antar bangun ruang sisi datar hari ini?</p>
+          </div>
+        </div>
+
+        <form onsubmit="handleBestieSubmit(event)" class="flex gap-2">
+          <input
+            id="bestie-input"
+            type="text"
+            placeholder="Tulis pertanyaanmu tentang kubus, balok, prisma, atau limas..."
+            class="flex-1 rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 focus:border-teal-500 focus:outline-none"
+          />
+          <button type="submit" class="rounded-xl bg-teal-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-teal-700">
+            Kirim
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 7. REKOR SKOR ANONIM & LES PRIVAT BESTIEMTK -->
+    <section id="section-rekor" class="page-section hidden space-y-6">
+      <div class="grid gap-6 lg:grid-cols-12">
+        <div class="glass-card rounded-3xl p-6 space-y-4 lg:col-span-6">
+          <h2 class="font-display text-xl font-bold text-slate-900">Rekor Skor Anonim</h2>
+          <p class="text-sm text-slate-600">Simpan capaian belajarmu secara anonim di perangkat ini untuk memantau progres.</p>
+
+          <div class="flex gap-2">
+            <input
+              id="anon-label-input"
+              type="text"
+              maxlength="24"
+              placeholder="Label anonim (misal: Peserta A)"
+              class="flex-1 rounded-xl border border-slate-300 px-3.5 py-2 text-sm text-slate-900 focus:border-teal-500 focus:outline-none"
+            />
+            <button onclick="saveAnonymousScore()" class="rounded-xl bg-sky-600 px-4 py-2 text-sm font-semibold text-white hover:bg-sky-700">
+              Simpan Skor
+            </button>
+          </div>
+
+          <div id="leaderboard-list" class="space-y-2 pt-1"></div>
+        </div>
+
+        <div class="glass-card rounded-3xl p-6 space-y-4 lg:col-span-6">
+          <span class="inline-block rounded-full bg-emerald-100 px-3 py-1 text-xs font-semibold text-emerald-800">
+            Les Privat &amp; Bimbingan Belajar
+          </span>
+          <h2 class="font-display text-xl font-bold text-slate-900">Bestiemtk</h2>
+          <p id="tutor-bio-text" class="text-sm leading-relaxed text-slate-700"></p>
+          <div class="rounded-2xl border border-teal-200 bg-teal-50/70 p-4 text-xs sm:text-sm text-slate-700 space-y-1">
+            <p><strong class="text-slate-900">Pengembang:</strong> <span id="creator-info"></span></p>
+            <p><strong class="text-slate-900">Program Studi:</strong> <span id="institution-info"></span></p>
+            <p><strong class="text-slate-900">WhatsApp:</strong> <span id="wa-info"></span></p>
+          </div>
+          <a
+            id="profil-wa-link"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex w-full items-center justify-center rounded-xl bg-emerald-600 px-4 py-3 text-sm font-semibold text-white transition hover:bg-emerald-700"
+          >
+            Hubungi Bestiemtk via WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="mt-10 border-t border-teal-900/10 bg-white/80 py-5 text-center text-xs text-slate-600">
+    <p><strong>Bestiemtk</strong> — Media Pembelajaran Bangun Ruang Sisi Datar | WhatsApp: 0895402223731</p>
+  </footer>
+
+  <script>
+    // Isi data konfigurasi ke elemen halaman
+    document.getElementById("top-wa-link").href = CONFIG.whatsappHref;
+    document.getElementById("profil-wa-link").href = CONFIG.whatsappHref;
+    document.getElementById("ggb-external-btn").href = CONFIG.geogebraUrl;
+    document.getElementById("tutor-bio-text").textContent = CONFIG.tutorBio;
+    document.getElementById("creator-info").textContent = CONFIG.creator;
+    document.getElementById("institution-info").textContent = CONFIG.institution;
+    document.getElementById("wa-info").textContent = CONFIG.whatsappNumber;
+
+    // Navigasi satu per satu
+    const navButtons = document.querySelectorAll(".nav-pill");
+    const sections = document.querySelectorAll(".page-section");
+
+    function switchSection(sectionId) {
+      sections.forEach((sec) => {
+        sec.classList.toggle("hidden", sec.id !== "section-" + sectionId);
+      });
+      navButtons.forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.section === sectionId);
+      });
+      if (sectionId === "simulasi3d") {
+        initThreeIfNeeded();
+      }
+      if (sectionId === "kuis") {
+        initPapanHitung();
+      }
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    navButtons.forEach((btn) => {
+      btn.addEventListener("click", () => switchSection(btn.dataset.section));
+    });
+
+    // Materi & Kalkulator Interaktif
+    const BANGUN_DATA = {
+      kubus: {
+        title: "Kubus",
+        summary: "Bangun ruang sisi datar yang dibatasi oleh 6 sisi berbentuk persegi yang kongruen.",
+        formulas: ["Luas Permukaan (Lp) = 6 × s²", "Volume (V) = s³", "Panjang Diagonal Ruang = s√3"],
+        fields: [{ id: "s", label: "Panjang rusuk s (cm)", val: 6 }],
+        calc: (d) => {
+          const s = Math.max(0, Number(d.s) || 0);
+          return {
+            "Luas Permukaan": `${(6 * s * s).toFixed(2)} cm²`,
+            "Volume": `${(s * s * s).toFixed(2)} cm³`
+          };
+        }
+      },
+      balok: {
+        title: "Balok",
+        summary: "Bangun ruang sisi datar dengan 3 pasang sisi berhadapan yang berbentuk persegi panjang.",
+        formulas: ["Luas Permukaan (Lp) = 2 × (p·l + p·t + l·t)", "Volume (V) = p × l × t"],
+        fields: [
+          { id: "p", label: "Panjang p (cm)", val: 8 },
+          { id: "l", label: "Lebar l (cm)", val: 5 },
+          { id: "t", label: "Tinggi t (cm)", val: 4 }
+        ],
+        calc: (d) => {
+          const p = Math.max(0, Number(d.p) || 0);
+          const l = Math.max(0, Number(d.l) || 0);
+          const t = Math.max(0, Number(d.t) || 0);
+          const lp = 2 * (p * l + p * t + l * t);
+          const v = p * l * t;
+          return {
+            "Luas Permukaan": `${lp.toFixed(2)} cm²`,
+            "Volume": `${v.toFixed(2)} cm³`
+          };
+        }
+      },
+      prisma: {
+        title: "Prisma Segitiga",
+        summary: "Bangun ruang dengan alas dan tutup segitiga yang kongruen serta sisi tegak persegi panjang.",
+        formulas: ["Luas Permukaan (Lp) = (2 × Luas Alas) + (Keliling Alas × t)", "Volume (V) = Luas Alas × tinggi prisma"],
+        fields: [
+          { id: "a", label: "Alas segitiga a (cm)", val: 6 },
+          { id: "ts", label: "Tinggi alas segitiga (cm)", val: 4 },
+          { id: "sm", label: "Sisi miring segitiga (cm)", val: 5 },
+          { id: "tp", label: "Tinggi prisma (cm)", val: 10 }
+        ],
+        calc: (d) => {
+          const a = Math.max(0, Number(d.a) || 0);
+          const ts = Math.max(0, Number(d.ts) || 0);
+          const sm = Math.max(0, Number(d.sm) || 0);
+          const tp = Math.max(0, Number(d.tp) || 0);
+          const la = 0.5 * a * ts;
+          const ka = a + ts + sm;
+          const lp = 2 * la + ka * tp;
+          const v = la * tp;
+          return {
+            "Luas Alas Segitiga": `${la.toFixed(2)} cm²`,
+            "Luas Permukaan": `${lp.toFixed(2)} cm²`,
+            "Volume": `${v.toFixed(2)} cm³`
+          };
+        }
+      },
+      limas: {
+        title: "Limas Segiempat",
+        summary: "Bangun ruang dengan alas segiempat dan sisi-sisi tegak berbentuk segitiga yang bertemu di satu puncak.",
+        formulas: ["Luas Permukaan (Lp) = Luas Alas + Jumlah Luas Sisi Tegak", "Volume (V) = ⅓ × Luas Alas × tinggi limas"],
+        fields: [
+          { id: "s", label: "Panjang sisi alas persegi s (cm)", val: 6 },
+          { id: "tl", label: "Tinggi limas (cm)", val: 4 },
+          { id: "tst", label: "Tinggi segitiga sisi tegak (cm)", val: 5 }
+        ],
+        calc: (d) => {
+          const s = Math.max(0, Number(d.s) || 0);
+          const tl = Math.max(0, Number(d.tl) || 0);
+          const tst = Math.max(0, Number(d.tst) || 0);
+          const la = s * s;
+          const sisiTegak = 4 * (0.5 * s * tst);
+          const lp = la + sisiTegak;
+          const v = (la * tl) / 3;
+          return {
+            "Luas Alas": `${la.toFixed(2)} cm²`,
+            "Luas Permukaan": `${lp.toFixed(2)} cm²`,
+            "Volume": `${v.toFixed(2)} cm³`
+          };
+        }
+      }
+    };
+
+    let activeBangun = "kubus";
+
+    function selectBangun(key) {
+      activeBangun = key;
+      document.querySelectorAll(".bangun-tab").forEach((b) => {
+        const isSel = b.id === "btn-m-" + key;
+        b.className = isSel
+          ? "bangun-tab rounded-xl bg-teal-600 px-3.5 py-2 text-xs sm:text-sm font-semibold text-white"
+          : "bangun-tab rounded-xl bg-teal-50 px-3.5 py-2 text-xs sm:text-sm font-semibold text-slate-700 hover:bg-teal-100";
+      });
+      const item = BANGUN_DATA[key];
+      document.getElementById("materi-penjelasan").innerHTML = `
+        <h3 class="font-display text-lg font-bold text-slate-900">${item.title}</h3>
+        <p class="text-sm leading-relaxed text-slate-700">${item.summary}</p>
+        <div class="space-y-1.5">
+          <p class="text-xs font-semibold uppercase tracking-wide text-teal-800">Rumus Utama</p>
+          ${item.formulas.map((f) => `<div class="rounded-xl bg-white px-3.5 py-2 text-xs sm:text-sm font-semibold text-slate-800 border border-teal-100">${f}</div>`).join("")}
+        </div>
+      `;
+
+      const inputsWrap = document.getElementById("kalkulator-inputs");
+      inputsWrap.innerHTML = item.fields.map((f) => `
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">${f.label}</label>
+          <input type="number" step="any" data-field="${f.id}" value="${f.val}" oninput="recalcBangun()" class="calc-input w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-sky-500 focus:outline-none" />
+        </div>
+      `).join("");
+      recalcBangun();
+    }
+
+    function recalcBangun() {
+      const item = BANGUN_DATA[activeBangun];
+      const vals = {};
+      document.querySelectorAll(".calc-input").forEach((inp) => {
+        vals[inp.dataset.field] = inp.value;
+      });
+      const res = item.calc(vals);
+      document.getElementById("kalkulator-hasil").innerHTML = Object.entries(res)
+        .map(([k, v]) => `<div class="flex items-center justify-between text-sm"><span class="text-slate-600">${k}</span><strong class="text-slate-900">${v}</strong></div>`)
+        .join("");
+    }
+
+    selectBangun("kubus");
+
+    // Three.js Simulasi 3D
+    let threeInitialized = false;
+    let scene, camera, renderer, currentMesh;
+    let isDragging = false, prevX = 0, prevY = 0;
+
+    function buildShapeGeometry(type) {
+      if (type === "box") return new THREE.BoxGeometry(2.4, 1.4, 1.6);
+      if (type === "prism") {
+        const shape = new THREE.Shape();
+        shape.moveTo(-1, -0.85);
+        shape.lineTo(1, -0.85);
+        shape.lineTo(0, 0.85);
+        shape.closePath();
+        const geo = new THREE.ExtrudeGeometry(shape, { depth: 1.8, bevelEnabled: false });
+        geo.center();
+        return geo;
+      }
+      if (type === "pyramid") return new THREE.ConeGeometry(1.55, 2.1, 4);
+      return new THREE.BoxGeometry(1.85, 1.85, 1.85);
+    }
+
+    function setThreeShape(type) {
+      const labels = {
+        cube: "Kubus",
+        box: "Balok",
+        prism: "Prisma Segitiga",
+        pyramid: "Limas Segiempat"
+      };
+      document.getElementById("three-shape-label").textContent = labels[type] || "Kubus";
+      if (!threeInitialized) {
+        initThreeIfNeeded();
+      }
+      if (!currentMesh) return;
+      scene.remove(currentMesh);
+      const geo = buildShapeGeometry(type);
+      const mat = new THREE.MeshPhongMaterial({ color: 0x0d9488, shininess: 65, transparent: true, opacity: 0.88 });
+      currentMesh = new THREE.Mesh(geo, mat);
+      const edges = new THREE.EdgesGeometry(geo);
+      const line = new THREE.LineSegments(edges, new THREE.LineBasicMaterial({ color: 0x0f2942 }));
+      currentMesh.add(line);
+      scene.add(currentMesh);
+    }
+
+    function initThreeIfNeeded() {
+      if (threeInitialized) return;
+      const container = document.getElementById("three-container");
+      const w = container.clientWidth || 500;
+      const h = container.clientHeight || 360;
+
+      scene = new THREE.Scene();
+      camera = new THREE.PerspectiveCamera(45, w / h, 0.1, 100);
+      camera.position.set(0, 1.4, 4.4);
+
+      renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+      renderer.setSize(w, h);
+      container.innerHTML = "";
+      container.appendChild(renderer.domElement);
+
+      const light = new THREE.DirectionalLight(0xffffff, 1.1);
+      light.position.set(3, 5, 4);
+      scene.add(light);
+      scene.add(new THREE.AmbientLight(0xdff6f5, 0.8));
+
+      const geo = buildShapeGeometry("cube");
+      const mat = new THREE.MeshPhongMaterial({ color: 0x0d9488, shininess: 65, transparent: true, opacity: 0.88 });
+      currentMesh = new THREE.Mesh(geo, mat);
+      const edges = new THREE.EdgesGeometry(geo);
+      currentMesh.add(new THREE.LineSegments(edges, new THREE.LineBasicMaterial({ color: 0x0f2942 })));
+      scene.add(currentMesh);
+
+      container.addEventListener("pointerdown", (e) => {
+        isDragging = true;
+        prevX = e.clientX;
+        prevY = e.clientY;
+      });
+      window.addEventListener("pointerup", () => { isDragging = false; });
+      container.addEventListener("pointermove", (e) => {
+        if (!isDragging || !currentMesh) return;
+        currentMesh.rotation.y += (e.clientX - prevX) * 0.01;
+        currentMesh.rotation.x += (e.clientY - prevY) * 0.01;
+        prevX = e.clientX;
+        prevY = e.clientY;
+      });
+
+      threeInitialized = true;
+      function animate() {
+        requestAnimationFrame(animate);
+        if (currentMesh && !isDragging) {
+          currentMesh.rotation.y += 0.006;
+        }
+        renderer.render(scene, camera);
+      }
+      animate();
+    }
+
+    // Kuis Berbabak Tanpa Batas
+    let quizRound = 1;
+    let quizScore = 0;
+    let quizStreak = 0;
+    let currentQuiz = null;
+
+    function generateQuizQuestion() {
+      const kind = Math.floor(Math.random() * 4);
+      let qText = "", ans = 0, hint = "", topic = "";
+
+      if (kind === 0) {
+        const s = Math.floor(Math.random() * 6) + 3;
+        topic = "Kubus";
+        qText = `Sebuah kubus memiliki panjang rusuk ${s} cm. Berapakah volume kubus tersebut (dalam cm³)?`;
+        ans = s * s * s;
+        hint = `Gunakan rumus Volume Kubus = s³ = ${s} × ${s} × ${s}.`;
+      } else if (kind === 1) {
+        const p = Math.floor(Math.random() * 5) + 4;
+        const l = Math.floor(Math.random() * 4) + 2;
+        const t = Math.floor(Math.random() * 4) + 3;
+        topic = "Balok";
+        qText = `Sebuah balok berukuran panjang ${p} cm, lebar ${l} cm, dan tinggi ${t} cm. Berapakah volumenya (dalam cm³)?`;
+        ans = p * l * t;
+        hint = `Gunakan rumus Volume Balok = p × l × t = ${p} × ${l} × ${t}.`;
+      } else if (kind === 2) {
+        const a = (Math.floor(Math.random() * 4) + 2) * 2;
+        const ts = Math.floor(Math.random() * 4) + 3;
+        const tp = Math.floor(Math.random() * 5) + 4;
+        topic = "Prisma Segitiga";
+        qText = `Alas prisma berbentuk segitiga dengan alas ${a} cm dan tinggi segitiga ${ts} cm. Jika tinggi prisma ${tp} cm, berapa volume prismanya (dalam cm³)?`;
+        ans = 0.5 * a * ts * tp;
+        hint = `Hitung dulu Luas Alas = ½ × ${a} × ${ts}, lalu kalikan tinggi prisma (${tp}).`;
+      } else {
+        const s = (Math.floor(Math.random() * 3) + 2) * 2;
+        const tl = Math.floor(Math.random() * 4) + 3;
+        topic = "Limas Segiempat";
+        qText = `Sebuah limas memiliki alas persegi dengan sisi ${s} cm dan tinggi limas ${tl} cm. Berapakah volume limas tersebut (dalam cm³)?`;
+        ans = (s * s * tl) / 3;
+        hint = `Gunakan rumus Volume Limas = ⅓ × (${s} × ${s}) × ${tl}.`;
+      }
+
+      currentQuiz = { ans, hint };
+      document.getElementById("quiz-topic-badge").textContent = topic;
+      document.getElementById("quiz-question").textContent = qText;
+      document.getElementById("quiz-answer-input").value = "";
+      document.getElementById("quiz-feedback").classList.add("hidden");
+      document.getElementById("quiz-hint").classList.add("hidden");
+      document.getElementById("next-quiz-btn").classList.add("hidden");
+    }
+
+    function toggleQuizHint() {
+      if (!currentQuiz) return;
+      const el = document.getElementById("quiz-hint");
+      el.textContent = currentQuiz.hint;
+      el.classList.toggle("hidden");
+    }
+
+    function checkQuizAnswer() {
+      if (!currentQuiz) return;
+      const raw = document.getElementById("quiz-answer-input").value;
+      const fb = document.getElementById("quiz-feedback");
+      fb.classList.remove("hidden");
+
+      if (raw === "") {
+        fb.className = "rounded-xl bg-amber-50 p-3.5 text-sm font-semibold text-amber-900 border border-amber-200";
+        fb.textContent = "Silakan isi angka jawaban terlebih dahulu.";
+        return;
+      }
+
+      const userVal = Number(raw);
+      if (Math.abs(userVal - currentQuiz.ans) < 0.01) {
+        quizScore += 10;
+        quizStreak += 1;
+        fb.className = "rounded-xl bg-emerald-50 p-3.5 text-sm font-semibold text-emerald-900 border border-emerald-200";
+        fb.textContent = `Tepat sekali! Jawabannya adalah ${currentQuiz.ans}. (+10 poin)`;
+        document.getElementById("next-quiz-btn").classList.remove("hidden");
+      } else {
+        quizStreak = 0;
+        fb.className = "rounded-xl bg-rose-50 p-3.5 text-sm font-semibold text-rose-900 border border-rose-200";
+        fb.textContent = `Belum tepat. Coba periksa kembali hitunganmu di Papan Hitung atau lihat bantuan rumus.`;
+      }
+      document.getElementById("quiz-score").textContent = quizScore;
+      document.getElementById("quiz-streak").textContent = quizStreak;
+    }
+
+    function nextQuizRound() {
+      quizRound += 1;
+      document.getElementById("quiz-round").textContent = quizRound;
+      generateQuizQuestion();
+    }
+
+    generateQuizQuestion();
+
+    // Papan Hitung
+    let papanReady = false;
+    let penColor = "#0284c7";
+
+    function setPenColor(c) {
+      penColor = c;
+    }
+
+    function clearPapanHitung() {
+      const canvas = document.getElementById("papan-hitung-canvas");
+      const ctx = canvas.getContext("2d");
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+    }
+
+    function initPapanHitung() {
+      if (papanReady) return;
+      const canvas = document.getElementById("papan-hitung-canvas");
+      const ctx = canvas.getContext("2d");
+      ctx.lineWidth = 3;
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
+
+      let drawing = false;
+      function pos(e) {
+        const rect = canvas.getBoundingClientRect();
+        const scaleX = canvas.width / rect.width;
+        const scaleY = canvas.height / rect.height;
+        return {
+          x: (e.clientX - rect.left) * scaleX,
+          y: (e.clientY - rect.top) * scaleY
+        };
+      }
+
+      canvas.addEventListener("pointerdown", (e) => {
+        drawing = true;
+        const p = pos(e);
+        ctx.strokeStyle = penColor;
+        ctx.beginPath();
+        ctx.moveTo(p.x, p.y);
+      });
+      canvas.addEventListener("pointermove", (e) => {
+        if (!drawing) return;
+        const p = pos(e);
+        ctx.lineTo(p.x, p.y);
+        ctx.stroke();
+      });
+      window.addEventListener("pointerup", () => { drawing = false; });
+      papanReady = true;
+    }
+
+    // 4 Mode Game Arcade
+    let arcadeMode = 1;
+    let arcadeScore = 0;
+    let arcadeCorrect = "";
+
+    const MODE_TITLES = {
+      1: "Mode 1: Kilat Volume",
+      2: "Mode 2: Tebak Bangun",
+      3: "Mode 3: Master Luas Permukaan",
+      4: "Mode 4: Tantangan Campuran"
+    };
+
+    function startArcadeMode(m) {
+      arcadeMode = m;
+      document.getElementById("arcade-mode-title").textContent = MODE_TITLES[m];
+      nextArcadeChallenge();
+    }
+
+    function nextArcadeChallenge() {
+      const resEl = document.getElementById("arcade-result");
+      resEl.textContent = "";
+      let prompt = "", correct = "", choices = [];
+
+      const activeM = arcadeMode === 4 ? (Math.floor(Math.random() * 3) + 1) : arcadeMode;
+
+      if (activeM === 1) {
+        const s = Math.floor(Math.random() * 5) + 2;
+        const v = s * s * s;
+        prompt = `Volume kubus dengan rusuk ${s} cm adalah ...`;
+        correct = `${v} cm³`;
+        choices = [correct, `${v + 6} cm³`, `${s * s} cm³`, `${v * 2} cm³`];
+      } else if (activeM === 2) {
+        const bank = [
+          { q: "Bangun ruang sisi datar yang memiliki 6 sisi persegi sama besar adalah ...", a: "Kubus", opts: ["Kubus", "Balok", "Limas Segitiga", "Prisma Segi Lima"] },
+          { q: "Bangun ruang yang memiliki 1 sisi alas dan 4 sisi tegak segitiga adalah ...", a: "Limas Segiempat", opts: ["Limas Segiempat", "Balok", "Kubus", "Prisma Segitiga"] },
+          { q: "Bangun ruang dengan alas dan tutup segitiga yang kongruen adalah ...", a: "Prisma Segitiga", opts: ["Prisma Segitiga", "Kubus", "Limas Segiempat", "Balok"] }
+        ];
+        const pick = bank[Math.floor(Math.random() * bank.length)];
+        prompt = pick.q;
+        correct = pick.a;
+        choices = pick.opts;
+      } else {
+        const s = Math.floor(Math.random() * 5) + 2;
+        const lp = 6 * s * s;
+        prompt = `Luas permukaan kubus dengan panjang rusuk ${s} cm adalah ...`;
+        correct = `${lp} cm²`;
+        choices = [correct, `${s * s * s} cm²`, `${4 * s * s} cm²`, `${lp + 12} cm²`];
+      }
+
+      arcadeCorrect = correct;
+      const shuffled = [...new Set(choices)].sort(() => Math.random() - 0.5);
+      document.getElementById("arcade-prompt").textContent = prompt;
+      document.getElementById("arcade-options").innerHTML = shuffled
+        .map((c) => `<button onclick="answerArcade('${c.replace(/'/g, "\\'")}')" class="rounded-xl border border-slate-200 bg-slate-50 px-4 py-2.5 text-left text-sm font-semibold text-slate-800 hover:border-teal-400 hover:bg-teal-50">${c}</button>`)
+        .join("");
+    }
+
+    function answerArcade(selected) {
+      const resEl = document.getElementById("arcade-result");
+      if (selected === arcadeCorrect) {
+        arcadeScore += 15;
+        document.getElementById("arcade-score").textContent = arcadeScore;
+        resEl.className = "text-sm font-semibold text-emerald-700";
+        resEl.textContent = `Benar! ${selected} (+15 poin)`;
+      } else {
+        resEl.className = "text-sm font-semibold text-rose-700";
+        resEl.textContent = `Kurang tepat. Jawaban yang benar: ${arcadeCorrect}`;
+      }
+    }
+
+    nextArcadeChallenge();
+
+    // Bestie AI
+    function replyBestie(question) {
+      const q = question.toLowerCase();
+      if (q.includes("limas")) {
+        return "Untuk volume limas, gunakan rumus V = ⅓ × Luas Alas × tinggi limas. Ingat bahwa tinggi limas tegak lurus ke alas, sedangkan tinggi segitiga sisi tegak dipakai saat menghitung luas permukaan.";
+      }
+      if (q.includes("kubus") && q.includes("balok")) {
+        return "Kubus memiliki 6 sisi persegi yang semuanya sama ukuran (Lp = 6s², V = s³). Balok memiliki pasangan ukuran panjang (p), lebar (l), dan tinggi (t) sehingga Lp = 2(pl + pt + lt) dan V = p × l × t.";
+      }
+      if (q.includes("prisma")) {
+        return "Untuk prisma segitiga, cari dulu Luas Alas segitiga (½ × alas × tinggi segitiga) dan Keliling Alas. Lalu gunakan V = Luas Alas × tinggi prisma dan Lp = (2 × Luas Alas) + (Keliling Alas × tinggi prisma).";
+      }
+      return "Langkah terbaik mengerjakan bangun ruang sisi datar: (1) catat ukuran yang diketahui beserta satuannya, (2) tentukan apakah yang dicari luas permukaan atau volume, lalu (3) hitung bertahap di Papan Hitung.";
+    }
+
+    function appendBestieMessage(sender, text, isUser = false) {
+      const log = document.getElementById("bestie-chat-log");
+      const box = document.createElement("div");
+      box.className = isUser
+        ? "ml-auto max-w-md rounded-2xl bg-teal-600 p-3.5 text-sm text-white"
+        : "max-w-lg rounded-2xl bg-white p-3.5 text-sm text-slate-800 border border-teal-100";
+      box.innerHTML = `<p class="text-xs font-semibold opacity-80 mb-1">${sender}</p><p>${text}</p>`;
+      log.appendChild(box);
+      log.scrollTop = log.scrollHeight;
+    }
+
+    function askBestiePreset(text) {
+      appendBestieMessage("Kamu", text, true);
+      appendBestieMessage("Bestie AI", replyBestie(text), false);
+    }
+
+    function handleBestieSubmit(e) {
+      e.preventDefault();
+      const inp = document.getElementById("bestie-input");
+      const val = inp.value.trim();
+      if (!val) return;
+      appendBestieMessage("Kamu", val, true);
+      appendBestieMessage("Bestie AI", replyBestie(val), false);
+      inp.value = "";
+    }
+
+    // Rekor Skor Anonim
+    const STORAGE_KEY = "bestiemtk_anon_scores_v1";
+
+    function getAnonScores() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+      } catch {
+        return [];
+      }
+    }
+
+    function renderLeaderboard() {
+      const list = document.getElementById("leaderboard-list");
+      const scores = getAnonScores().sort((a, b) => b.total - a.total).slice(0, 8);
+      if (!scores.length) {
+        list.innerHTML = `<p class="rounded-xl bg-slate-50 p-3 text-xs text-slate-600">Belum ada rekor tersimpan di perangkat ini.</p>`;
+        return;
+      }
+      list.innerHTML = scores
+        .map((item, idx) => `
+          <div class="flex items-center justify-between rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs sm:text-sm">
+            <span class="font-semibold text-slate-800">#${idx + 1} ${item.label}</span>
+            <span class="font-bold text-teal-700">${item.total} poin</span>
+          </div>
+        `)
+        .join("");
+    }
+
+    function saveAnonymousScore() {
+      const rawLabel = document.getElementById("anon-label-input").value.trim();
+      const label = rawLabel || "Peserta Anonim";
+      const total = quizScore + arcadeScore;
+      const current = getAnonScores();
+      current.push({ label, total, at: Date.now() });
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(current));
+      document.getElementById("anon-label-input").value = "";
+      renderLeaderboard();
+    }
+
+    renderLeaderboard();
+  </script>
+</body>
+</html>
